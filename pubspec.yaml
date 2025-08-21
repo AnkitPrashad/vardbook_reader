@@ -1,0 +1,32 @@
+name: vardbook_reader
+publish_to: 'none'
+description: QR-scan → download EPUB/ZIP → offline reader inside the app.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter: { sdk: flutter }
+  cupertino_icons: ^1.0.8
+  mobile_scanner: ^7.0.1
+  dio: ^5.7.0
+  sqflite: ^2.4.2
+  path_provider: ^2.1.4
+  crypto: ^3.0.3
+  flutter_inappwebview: ^6.1.5
+  archive: ^3.6.1
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test: { sdk: flutter }
+  flutter_lints: ^4.0.0
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - assets/epubjs/epub.min.js
+    - assets/epub_reader/index.html
+    - assets/epub_reader/styles.css
